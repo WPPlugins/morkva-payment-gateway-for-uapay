@@ -4,7 +4,7 @@ Tags: uapay, payment gateway, apple pay, google pay, ukraine
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,6 +13,13 @@ Accept card, Apple Pay and Google Pay payments in WooCommerce through UAPAY inte
 == Description ==
 
 morkva Payment Gateway for UAPAY connects your WooCommerce store to UAPAY internet acquiring.
+
+= Who it is for =
+
+* Stores with an account in one of these banks: PUMB, Oschadbank, Sense Bank, Raiffeisen Bank.
+* Stores that work with several banks or accounts.
+
+= Features =
 
 * **Two ways to pay:** redirect the buyer to the UAPAY payment page, or show the payment form in a frame on your own site.
 * **Reliable status:** the order is marked paid only after the plugin checks the payment with UAPAY, never from the callback alone. Callbacks are verified by their signature.
@@ -79,6 +86,9 @@ The frame is opened with payment permission (allow="payment"), but whether a wal
 4. Order screen: UAPAY payment details for fiscal receipts (card, approval code, RRN, commission) and a link to the UAPAY receipt.
 
 == Changelog ==
+
+= 0.2.2 =
+* [ui] The description now says who the plugin is for.
 
 = 0.2.1 =
 * Fixed: a paid order could be processed twice when the UAPAY callback and the buyer's return arrived at the same moment — the buyer and the store got the order emails twice and the payment details were stored twice. Now only one of them applies the payment.

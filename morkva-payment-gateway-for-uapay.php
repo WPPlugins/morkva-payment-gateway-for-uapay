@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       morkva Payment Gateway for UAPAY
  * Description:       Card, Apple Pay and Google Pay payments through UAPAY internet acquiring: redirect to the UAPAY payment page or pay in a frame on your site, with refunds from the order screen.
- * Version:           0.2.1
+ * Version:           0.2.2
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MRKV_UAPAY_VERSION', '0.2.1' );
+define( 'MRKV_UAPAY_VERSION', '0.2.2' );
 define( 'MRKV_UAPAY_FILE', __FILE__ );
 define( 'MRKV_UAPAY_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MRKV_UAPAY_URL', plugin_dir_url( __FILE__ ) );
