@@ -1,0 +1,148 @@
+.mrkv-uapay-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.mrkv-uapay-logo {
+	display: block;
+	line-height: 0;
+}
+
+.mrkv-uapay-logo img {
+	display: block;
+	width: 114px;
+	height: auto;
+}
+
+.mrkv-uapay-settings {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+	margin-top: 10px;
+}
+
+.mrkv-uapay-settings__main {
+	flex: 3;
+	min-width: 0;
+}
+
+.mrkv-uapay-settings__main textarea {
+	max-width: 400px;
+}
+
+/* Help tip right after the field name, not pushed to the edge of the column. */
+.woocommerce .mrkv-uapay-settings .mrkv-uapay-settings__main table.form-table th label .woocommerce-help-tip {
+	position: relative;
+	top: auto;
+	right: auto;
+	margin: -2px 0 0 4px;
+	vertical-align: middle;
+}
+
+.mrkv-uapay-settings .notice.inline {
+	margin: 10px 0;
+}
+
+.mrkv-uapay-logo-preview {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 30px;
+	margin-left: 12px;
+	padding: 6px 10px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	vertical-align: middle;
+	box-sizing: border-box;
+}
+
+.mrkv-uapay-logo-preview.is-dark {
+	background: #1d2327;
+	border-color: #1d2327;
+}
+
+.mrkv-uapay-logo-preview[hidden] {
+	display: none;
+}
+
+.mrkv-uapay-logo-preview img {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+.mrkv-uapay-callback-url {
+	word-break: break-all;
+}
+
+.mrkv-uapay-test-result {
+	margin-left: 8px;
+}
+
+.mrkv-uapay-test-result.is-ok {
+	color: #00a32a;
+}
+
+.mrkv-uapay-test-result.is-error {
+	color: #d63638;
+}
+
+.mrkv-uapay-sidebar {
+	flex: 1;
+	min-width: 250px;
+}
+
+.mrkv-uapay-sidebar__card {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	margin-bottom: 15px;
+}
+
+.mrkv-uapay-sidebar__card h3 {
+	margin-top: 0;
+}
+
+.mrkv-uapay-sidebar__card .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.mrkv-uapay-stars,
+.mrkv-uapay-stars .star-rating {
+	display: inline-flex;
+	align-items: center;
+}
+
+.mrkv-uapay-stars .star-rating .star {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	vertical-align: middle;
+}
+
+.mrkv-uapay-sidebar__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.mrkv-uapay-sidebar__plugins {
+	list-style: disc;
+	padding-left: 17px;
+}
+
+@media (max-width: 768px) {
+	.mrkv-uapay-settings {
+		flex-direction: column;
+	}
+
+	.mrkv-uapay-sidebar {
+		width: 100%;
+	}
+}

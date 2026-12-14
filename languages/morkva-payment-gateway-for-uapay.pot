@@ -1,0 +1,449 @@
+# Copyright (C) 2026 morkva
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: morkva Payment Gateway for UAPAY 0.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/morkva-payment-gateway-for-uapay\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-04T12:31:46+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: morkva-payment-gateway-for-uapay\n"
+
+#. Plugin Name of the plugin
+#: morkva-payment-gateway-for-uapay.php
+#: includes/class-mrkv-uapay-gateway.php:58
+msgid "morkva Payment Gateway for UAPAY"
+msgstr ""
+
+#. Description of the plugin
+#: morkva-payment-gateway-for-uapay.php
+msgid "Card, Apple Pay and Google Pay payments through UAPAY internet acquiring: redirect to the UAPAY payment page or pay in a frame on your site, with refunds from the order screen."
+msgstr ""
+
+#. Author of the plugin
+#: morkva-payment-gateway-for-uapay.php
+msgid "morkva"
+msgstr ""
+
+#. Author URI of the plugin
+#: morkva-payment-gateway-for-uapay.php
+msgid "https://morkva.co.ua"
+msgstr ""
+
+#. translators: 1: invoice id, 2: payment id.
+#: includes/class-mrkv-uapay-callback.php:173
+#, php-format
+msgid "Another UAPAY payment was received for this already paid order (invoice %1$s, payment %2$s). Refund it in the UAPAY account if it is a duplicate."
+msgstr ""
+
+#. translators: 1: amount received in kopecks, 2: order total in kopecks.
+#: includes/class-mrkv-uapay-callback.php:191
+#, php-format
+msgid "UAPAY payment amount (%1$d kop.) does not match the order total (%2$d kop.). Check the payment before shipping."
+msgstr ""
+
+#. translators: %s: payment id.
+#: includes/class-mrkv-uapay-callback.php:204
+#, php-format
+msgid "UAPAY payment completed. Payment ID: %s"
+msgstr ""
+
+#. translators: %s: UAPAY payment status.
+#: includes/class-mrkv-uapay-callback.php:278
+#, php-format
+msgid "UAPAY payment was not completed (status %s)."
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:327
+msgid "The order is not paid yet. You can pay it now."
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:378
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:382
+msgid "The gateway is not loaded."
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:388
+msgid "sandbox"
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:388
+msgid "live"
+msgstr ""
+
+#. translators: %s: sandbox or live.
+#: includes/class-mrkv-uapay-callback.php:390
+#, php-format
+msgid "Connected to UAPAY (%s)."
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:446
+msgid "The payment was not completed. You can try again."
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:472
+msgid "Redirecting…"
+msgstr ""
+
+#: includes/class-mrkv-uapay-callback.php:474
+msgid "Continue"
+msgstr ""
+
+#: includes/class-mrkv-uapay-client.php:72
+msgid "UAPAY did not return a session id."
+msgstr ""
+
+#: includes/class-mrkv-uapay-client.php:109
+msgid "Enter the UAPAY client ID and secret key in the payment method settings."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: start of the response body.
+#: includes/class-mrkv-uapay-client.php:139
+#, php-format
+msgid "Unexpected UAPAY response (HTTP %1$s): %2$s"
+msgstr ""
+
+#: includes/class-mrkv-uapay-client.php:152
+msgid "UAPAY response signature does not match the secret key."
+msgstr ""
+
+#: includes/class-mrkv-uapay-client.php:202
+msgid "UAPAY rejected the request because the server clock is off by more than 20 seconds. Ask your hosting provider to sync the server time (NTP)."
+msgstr ""
+
+#: includes/class-mrkv-uapay-client.php:204
+msgid "check that the secret key belongs to this client ID and to the selected mode (test or live)."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:59
+msgid "Card, Apple Pay and Google Pay payments through UAPAY internet acquiring."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:81
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:82
+msgid "Enable UAPAY payments"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:87
+msgid "Title"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:89
+msgid "Payment method name the buyer sees at checkout."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:90
+msgid "Card, Apple Pay, Google Pay"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:94
+msgid "Description"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:96
+msgid "Shown under the payment method at checkout."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:97
+msgid "Pay securely by card, Apple Pay or Google Pay via UAPAY."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:101
+msgid "Payment page language"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:104
+msgid "Auto (site language)"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:105
+msgid "Ukrainian"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:106
+msgid "English"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:108
+msgid "Auto: Ukrainian for a Ukrainian site (or the Ukrainian version of a multilingual site), English for any other language."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:113
+msgid "Logo at checkout"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:116
+msgid "No logo"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:117
+msgid "For a light background (red)"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:118
+msgid "For a dark background (white)"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:120
+msgid "Shown next to the payment method name."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:125
+msgid "Logo width, px"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:135
+msgid "Client ID"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:137
+msgid "Shop ID from your UAPAY account."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:141
+msgid "Secret key"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:143
+msgid "Shown in your UAPAY account next to the shop. Leave empty to keep the saved key."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:147
+msgid "Test mode"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:148
+msgid "Use the UAPAY sandbox (api.demo.uapay.ua)"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:150
+msgid "The sandbox needs keys from a test account at account.demo.uapay.ua. No real money is charged."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:154
+msgid "Payment page"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:157
+msgid "Redirect to the UAPAY payment page"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:158
+msgid "Payment form on your site (frame)"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:160
+msgid "With the frame, the buyer stays on your site: the UAPAY form opens on the order payment page. If the form does not load, the buyer gets a link to open it directly."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:164
+msgid "Auto redirect to Thank you page"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:166
+msgid "After payment, UAPAY can send the buyer back to your Thank you page automatically, without the \"Go to the website\" button. This feature is OFF by default. To enable it, ask UAPAY support. With auto redirect on, UAPAY does not email the receipt to the customer: sending it becomes the responsibility of your store. The receipt link is saved in the UAPAY box on the order screen."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:169
+msgid "Debug log"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:170
+msgid "Log API requests and callbacks"
+msgstr ""
+
+#. translators: %s: log source name.
+#: includes/class-mrkv-uapay-gateway.php:173
+#, php-format
+msgid "WooCommerce → Status → Logs, source \"%s\". Errors are always logged. Keys are never logged."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:325
+msgid "UAPAY accepts payments from 1 UAH."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-mrkv-uapay-gateway.php:338
+#, php-format
+msgid "Payment for order #%s"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:357
+msgid "UAPAY did not return a payment page."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:359
+msgid "UAPAY invoice was not created:"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:360
+msgid "The payment could not be started. Please try again or choose another payment method."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:403
+msgid "The order is paid. View order details"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:420
+#: morkva-payment-gateway-for-uapay.php:117
+msgid "UAPAY payment form"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:422
+#: morkva-payment-gateway-for-uapay.php:119
+msgid "Payment form not showing?"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:423
+#: morkva-payment-gateway-for-uapay.php:120
+msgid "Open the payment page"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:453
+msgid "This order has no UAPAY payment to refund."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:458
+msgid "Refund amount must be greater than zero."
+msgstr ""
+
+#. translators: %s: refunded amount with currency.
+#: includes/class-mrkv-uapay-gateway.php:477
+#, php-format
+msgid "UAPAY refund of %s accepted."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:478
+msgid "Reason:"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:492
+msgid "Return to payments"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:514
+msgid "UAPAY accepts payments in UAH only. The method is hidden at checkout while the store currency is different."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:516
+msgid "The method is enabled but buyers do not see it yet: enter the client ID and secret key and save."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:526
+msgid "Callback URL"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:529
+msgid "Copy"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:531
+msgid "The plugin sends this address with every invoice. For live payments, UAPAY delivers callbacks only to approved addresses: send this URL and your server IP to your UAPAY manager, and tell them if the IP changes. Without callbacks, payments are still confirmed when the buyer returns to the site."
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:533
+msgid "Check connection"
+msgstr ""
+
+#: includes/class-mrkv-uapay-gateway.php:536
+msgid "Uses the saved settings: save first if you changed the keys."
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:24
+msgid "Card"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:25
+msgid "Payment system"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:26
+msgid "Approval code"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:28
+msgid "Merchant ID"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:29
+msgid "Terminal ID"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:30
+msgid "Commission"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:31
+msgid "Payment ID"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:32
+msgid "Invoice ID"
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:62
+msgid "Payment details appear here once UAPAY confirms the payment."
+msgstr ""
+
+#: includes/class-mrkv-uapay-order-box.php:77
+msgid "UAPAY receipt (PDF)"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:43
+msgid "Like this plugin?"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:45
+msgid "Support our efforts with a 5-star review at"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:49
+msgid "Leave a review"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:52
+msgid "Not good enough for 5 stars? Contact us via the widget on our website, or check the documentation."
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:54
+msgid "Go to the website"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:55
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:78
+msgid "Other free plugins"
+msgstr ""
+
+#: includes/class-mrkv-uapay-sidebar.php:79
+msgid "All our plugins are cross-compatible"
+msgstr ""
+
+#: morkva-payment-gateway-for-uapay.php:118
+msgid "Close"
+msgstr ""
+
+#: morkva-payment-gateway-for-uapay.php:209
+msgid "Checking…"
+msgstr ""
+
+#: morkva-payment-gateway-for-uapay.php:210
+msgid "Copied"
+msgstr ""
+
+#: morkva-payment-gateway-for-uapay.php:227
+msgid "Settings"
+msgstr ""
